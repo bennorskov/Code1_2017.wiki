@@ -19,4 +19,4 @@ I'd copy and paste this example:
 
 [Bateel Saber's Madlib](https://github.com/Bateelsaber/Code-1)
 
-[Ojasvin Kirpane's Madlib](https://github.com/okirpane/Ojasvin-s-Repo)
+[Ojasvin Kirpane's Madlib](https://github.com/okirpane/Ojasvin-s-Repo/blob/master/Code1_HW1.pde)
