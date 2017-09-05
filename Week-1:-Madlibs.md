@@ -9,7 +9,7 @@ I'd copy and paste this example:
 
 [Jackie Xia's Madlib](https://github.com/j4ckietx/Code1B)
 
-[Yang Shen's Madlib](https://github.com/cocosy/code1_fall2017)
+[Yang Shen's Madlib](https://github.com/cocosy/code1_fall2017/blob/master/code1assignment1.pde)
 
 [Qinglin Wang's Madlib](https://github.com/wangq814/Qinglin)
 
