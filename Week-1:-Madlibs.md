@@ -7,3 +7,5 @@ I'd copy and paste this example:
 
 [Ben Norskov's Madlib](https://github.com/bennorskov/Code1_2017/wiki/)
 
+[Jackie Xia's Madlib](https://github.com/j4ckietx/Code1B)
+
