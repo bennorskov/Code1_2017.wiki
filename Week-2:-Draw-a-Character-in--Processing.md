@@ -5,4 +5,4 @@ Create an original character and draw it in Processing. Use variables (float and
 
 I'd copy and paste this example:
 
-[Ben Norskov's Madlib](https://github.com/bennorskov/Code1_2017/wiki/)
+[Ben Norskov's Character](https://github.com/bennorskov/Code1_2017/wiki/)
