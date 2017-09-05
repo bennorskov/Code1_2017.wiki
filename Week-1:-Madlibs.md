@@ -17,7 +17,7 @@ I'd copy and paste this example:
 
 [Alyssa Joines's Madlib](https://github.com/abjoines/processing/blob/master/madlib_week1.pde)
 
-[Bateel Saber's Madlib](https://github.com/Bateelsaber/Code-1)
+[Bateel Saber's Madlib](https://github.com/Bateelsaber/Code-1/blob/master/madlib/madlib.pde)
 
 [Ojasvin Kirpane's Madlib](https://github.com/okirpane/Ojasvin-s-Repo/blob/master/Code1_HW1.pde)
 
