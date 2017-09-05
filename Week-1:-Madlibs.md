@@ -9,3 +9,4 @@ I'd copy and paste this example:
 
 [Jackie Xia's Madlib](https://github.com/j4ckietx/Code1B)
 
+[Yang Shen's Madlib](https://github.com/cocosy/code1_fall2017)
