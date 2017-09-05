@@ -13,7 +13,7 @@ I'd copy and paste this example:
 
 [Qinglin Wang's Madlib](https://github.com/wangq814/Qinglin)
 
-[Natasha Tolia's Madlib](https://github.com/tolin478/Code-1)
+[Natasha Tolia's Madlib](https://github.com/tolin478/Code-1/blob/master/madlib)
 
 [Alyssa Joines's Madlib](https://github.com/abjoines/processing/blob/master/madlib_week1.pde)
 
