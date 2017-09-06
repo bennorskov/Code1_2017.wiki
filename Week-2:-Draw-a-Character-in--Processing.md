@@ -1,5 +1,7 @@
 ## Homework!
-Create an original character and draw it in Processing. Use variables (float and int) to make your life easier. 
+Create an original character and draw it in Processing. It must have at least two appendages (arm, leg, tentacle, elbows, etc...), and multiple facial features. I'm looking for a cartoon level of fidelity.
+
+Use variables (float and int) to make your life easier. 
 
 ### Link to your repository below by editing this page with your name and link. 
 
