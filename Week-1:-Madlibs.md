@@ -30,3 +30,5 @@ I'd copy and paste this example:
 [Kimberly Chan's Madlib](https://github.com/chank078/code12017/commit/b61ee72db05efec42e58b639ef4e8c79c206eed8)
 
 [Ellie Dlouha's Madlib](https://github.com/elliedlouha/madlib/blob/master/madlib_code1/madlib_code1.pde)
+
+[Julie Kim's Madlib](https://github.com/jkim289/Code-1-2017/blob/master/Mad_Libs/Mad_Libs.pde)
