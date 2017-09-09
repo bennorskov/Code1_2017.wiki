@@ -34,3 +34,5 @@ I'd copy and paste this example:
 [Julie Kim's Madlib](https://github.com/jkim289/Code-1-2017/blob/master/Mad_Libs/Mad_Libs.pde)
 
 [Chella Man's Madlib]( https://github.com/chellaman/MadLibs)
+
+[Yizhou Chen's Madlib](https://github.com/chenyizhou97/Code1)
