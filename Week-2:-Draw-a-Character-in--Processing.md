@@ -17,4 +17,4 @@ I'd copy and paste this example:
 
 [Alyssa Joines' Character](https://github.com/abjoines/processing/blob/master/characterdrawing2.pde)
 
-[Qinglin Wang's Character](https://github.com/wangq814/Qinglin/tree/master/character_code1_static/character_active)
+[Qinglin Wang's Character](https://github.com/wangq814/Qinglin/tree/master/week2-character)
