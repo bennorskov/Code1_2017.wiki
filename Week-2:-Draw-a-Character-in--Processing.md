@@ -12,3 +12,5 @@ I'd copy and paste this example:
 [Ojasvin's Kirpane's Character](https://github.com/okirpane/Ojasvin-s-Repo/blob/master/Cartoon.pde)
 
 [Bateel Saber's Character](https://github.com/Bateelsaber/Code-1/blob/master/character/character.pde)
+
+[Yizhou Chen's Character](https://github.com/chenyizhou97/Code1/blob/master/Cat_Sketch.pde)
