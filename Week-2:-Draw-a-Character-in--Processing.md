@@ -14,3 +14,5 @@ I'd copy and paste this example:
 [Bateel Saber's Character](https://github.com/Bateelsaber/Code-1/blob/master/character/character.pde)
 
 [Yizhou Chen's Character](https://github.com/chenyizhou97/Code1/blob/master/Cat_Sketch.pde)
+
+[Alyssa Joines' Character](https://github.com/abjoines/processing/blob/master/characterdrawing2.pde)
