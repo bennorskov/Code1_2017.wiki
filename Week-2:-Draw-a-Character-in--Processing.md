@@ -18,3 +18,5 @@ I'd copy and paste this example:
 [Alyssa Joines' Character](https://github.com/abjoines/processing/blob/master/characterdrawing2.pde)
 
 [Qinglin Wang's Character](https://github.com/wangq814/Qinglin/tree/master/week2-character)
+
+[Jackie Xia's Character](https://github.com/j4ckietx/Code1B/blob/master/week_2_character.pde)
