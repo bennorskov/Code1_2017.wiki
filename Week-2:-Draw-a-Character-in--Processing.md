@@ -22,3 +22,5 @@ I'd copy and paste this example:
 [Jackie Xia's Character](https://github.com/j4ckietx/Code1B/blob/master/week_2_character.pde)
 
 [Julie Kim's Little Dude](https://github.com/jkim289/Code-1-2017/blob/master/Little_Dude_Drawing.pde)
+
+[Chella Man's Character](https://github.com/chellaman/Moving-Character)
