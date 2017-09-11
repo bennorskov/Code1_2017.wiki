@@ -24,3 +24,5 @@ I'd copy and paste this example:
 [Julie Kim's Little Dude](https://github.com/jkim289/Code-1-2017/blob/master/Little_Dude_Drawing.pde)
 
 [Chella Man's Character](https://github.com/chellaman/Moving-Character)
+
+[Andy Sun's Character](https://github.com/suna151/code1/blob/master/hw2)
