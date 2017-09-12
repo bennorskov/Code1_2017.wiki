@@ -31,4 +31,4 @@ I'd copy and paste this example:
 
 [Natasha Tolia's Robot Friend](https://github.com/tolin478/Code-1/blob/master/character_sketch.pde)
 
-[Ellie's Character](https://github.com/elliedlouha/character/blob/master/character.pde)
+[Ellie Dlouha's Character](https://github.com/elliedlouha/character/blob/master/character.pde)
