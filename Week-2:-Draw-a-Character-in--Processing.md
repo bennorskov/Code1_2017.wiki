@@ -31,6 +31,6 @@ I'd copy and paste this example:
 
 [Natasha Tolia's Robot Friend](https://github.com/tolin478/Code-1/blob/master/character_sketch.pde)
 
-[Mickell Ford's Omniscient Entity] (https://github.com/onyxprime0/Onyx_repos/blob/master/omnicent_being.pde)
+[Mickell Ford's Omniscient Entity](https://github.com/onyxprime0/Onyx_repos/blob/master/omnicent_being.pde)
 
 [Ellie Dlouha's Character](https://github.com/elliedlouha/character/blob/master/character.pde)
