@@ -19,7 +19,7 @@ I'd copy and paste this example:
 
 [Qinglin Wang's Character](https://github.com/wangq814/Qinglin/tree/master/week2-character)
 
-[Jackie Xia's Character](https://github.com/j4ckietx/Code1B/blob/master/week_2_character.pde)
+[Jackie Xia's Character](https://github.com/j4ckietx/Code1B/blob/master/2_BananaGuy.pde)
 
 [Julie Kim's Little Dude](https://github.com/jkim289/Code-1-2017/blob/master/Little_Dude_Drawing.pde)
 
