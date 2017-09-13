@@ -7,7 +7,7 @@ I'd copy and paste this example:
 
 [Ben Norskov's Madlib](https://github.com/bennorskov/Code1_2017/wiki/)
 
-[Jackie Xia's Madlib](https://github.com/j4ckietx/Code1B)
+[Jackie Xia's Madlib](https://github.com/j4ckietx/Code1B/blob/master/1_Madlib.pde)
 
 [Yang Shen's Madlib](https://github.com/cocosy/code1_fall2017/blob/master/code1assignment1.pde)
 
