@@ -19,3 +19,5 @@ I'd copy and paste this example:
 [Ojasvin Kirpane's Button](https://github.com/okirpane/Ojasvin-s-Repo/blob/master/Code_Week3.pde)
 
 [Julie Kim's Button](https://github.com/jkim289/Code-1-2017/blob/master/mystery_buttons/mystery_buttons.pde)
+
+[Yizhou Chen's Button](https://github.com/chenyizhou97/Code1/blob/master/Button_Assignment/Button_Assignment.pde)
