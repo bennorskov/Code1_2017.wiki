@@ -27,3 +27,5 @@ I'd copy and paste this example:
 [Qinglin Wang'a Button](https://github.com/wangq814/Qinglin/blob/master/MOVING_BUTTON_WEEK3.pde)
 
 [Alyssa Joines' Button](https://github.com/abjoines/processing/blob/master/button_.pde)
+
+[Kimberly Chan's Button] (https://github.com/chank078/code12017/blob/master/k.chan_code1_hw3_button/K_ChanCode_1_HW_3.pde)
