@@ -1,0 +1,12 @@
+## Homework!
+Make a circle bounce off your button. The button needs to activate when the circle hits it. You still need to be able to click on the button to activate it.  
+
+Extra Credit (50 points) for a round button with accurate collisions
+
+Extra Credit (+100 points) for making breakout with a moveable paddle, and two breakable bricks. 
+
+### Link to your repository below by editing this page with your name and link. 
+
+I'd copy and paste this example:
+
+[Ben Norskov's Bouncy Button](https://github.com/bennorskov/Code1_2017/wiki/)
