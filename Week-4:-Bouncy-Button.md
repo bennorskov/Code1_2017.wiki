@@ -35,5 +35,4 @@ I'd copy and paste this example:
 
 [Yizhou Chen's button](https://github.com/chenyizhou97/Code1/blob/master/Button_Assignment/Button_Assignment.pde)
 
-[Mickell Sucks At Math, Made Things bounce and Is Tired] 
-(https://github.com/onyxprime0/Onyx_repos/blob/master/shootbricks)
+[Mickell Sucks At Math, Made Things bounce and Is Tired](https://github.com/onyxprime0/Onyx_repos/blob/master/shootbricks)
