@@ -20,3 +20,5 @@ I'd copy and paste this example:
 [Alyssa Joines' Bouncy Button](https://github.com/abjoines/processing/blob/master/bouncyButton.pde)
 
 [Jackie Xia's Bouncy Button](https://github.com/j4ckietx/Code1B/blob/master/4_breakout.pde)
+
+[Qinglin Wang's Bouncy Button](https://github.com/wangq814/Qinglin/blob/master/week4_bouncy%20button/week4_bouncy_button/week4_bouncy_button.pde)
