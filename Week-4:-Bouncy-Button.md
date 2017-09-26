@@ -27,4 +27,4 @@ I'd copy and paste this example:
 
 [Julie Kim's Bouncy Button](https://github.com/jkim289/Code-1-2017/blob/master/bouncingButton.pde)
 
-[Kimberly Chan's Bouncy Button] (https://github.com/chank078/code12017/blob/master/kchan_code1_hw4_ballbutton/kchanhw4ballbounce.pde)
+[Kimberly Chan's Bouncy Button](https://github.com/chank078/code12017/blob/master/kchan_code1_hw4_ballbutton/kchanhw4ballbounce.pde)
