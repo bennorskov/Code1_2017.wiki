@@ -24,3 +24,5 @@ I'd copy and paste this example:
 [Qinglin Wang's Bouncy Button](https://github.com/wangq814/Qinglin/blob/master/week4_bouncy%20button/week4_bouncy_button/week4_bouncy_button.pde)
 
 [Andy Sun's Bouncy Button](https://github.com/suna151/code1/blob/master/hw4)
+
+[Julie Kim's Bouncy Button](https://github.com/jkim289/Code-1-2017/blob/master/bouncingButton.pde)
