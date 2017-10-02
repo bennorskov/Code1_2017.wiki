@@ -22,3 +22,5 @@ I'd copy and paste this example:
 [Ellie's Multiple Circles Bouncing](https://github.com/elliedlouha/multiple_circles_bounce/blob/master/multiple_bouncing_circles/multiple_bouncing_circles.pde)
 
 [Chella Man's Many Circles](https://github.com/chellaman/Many-Bouncing-Objects/blob/master/Circle_Bounce_Array.pde)
+
+[Yizhou Chen's Many Circles](https://github.com/chenyizhou97/Code1/blob/master/Many_Bouncing_Circle/Many_Bouncing_Circle.pde)
