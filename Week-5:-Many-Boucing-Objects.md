@@ -1,1 +1,19 @@
-Your homework for this week is to make 50 or more objects bounce off a square. You'll need to use for loops and arrays to accomplish this task. 
+## Homework!
+Your homework this week is to make more than 50 (yes 50!) circles bounce off of one (or more!) rectangles! 
+
+You'll have to use for loops and arrays to accomplish this. You get bonus points if you:
+* Use vectors to make circles run into each other (hard)
+* Change rectangles in some way when you hit them with a circle (a little easier)
+* Change circles when they hit a rectangle (moderately difficult)
+
+### Hints:
+* You'll need an array for each circle's x position, y position, x speed, and y speed
+* Figure out how to do this with one circle first without arrays
+* Tutors are available. They were hired because they're good at this stuff. They should all know processing. 
+
+### Link to your repository below by editing this page with your name and link. 
+
+I'd copy and paste this example:
+
+[Ben Norskov's Many Circles](https://github.com/bennorskov/Code1_2017/wiki/)
+
