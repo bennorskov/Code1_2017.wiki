@@ -28,3 +28,5 @@ I'd copy and paste this example:
 [Andy Sun's Bouncing Circles](https://github.com/suna151/code1/blob/master/hw5)
 
 [Julie Kim's Many Bouncing Circles](https://github.com/jkim289/Code-1-2017/blob/master/manyBouncingCircles.pde)
+
+[Kimberly Chan's Bouncing Circles](https://github.com/chank078/code12017/blob/master/k.chan_code1_hw5_bouncingballs/k.chan_code1_hw5_bouncingballs.pde)
