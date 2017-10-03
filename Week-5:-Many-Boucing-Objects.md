@@ -32,3 +32,5 @@ I'd copy and paste this example:
 [Kimberly Chan's Bouncing Circles](https://github.com/chank078/code12017/blob/master/k.chan_code1_hw5_bouncingballs/k.chan_code1_hw5_bouncingballs.pde)
 
 [Alyssa Joines' Many Circles](https://github.com/abjoines/processing/blob/master/manyBouncy.pde)
+
+[Qinglin Wang's Bouncing Circles](https://github.com/wangq814/Qinglin/blob/master/week5_array.pde)
