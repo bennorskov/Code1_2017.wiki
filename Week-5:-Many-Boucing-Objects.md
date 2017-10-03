@@ -37,4 +37,4 @@ I'd copy and paste this example:
 
 [Natasha Tolia's Bouncing Circles](https://github.com/tolin478/Code-1/blob/master/many_bouncing_balls.pde)
 
-[Ojasvin's Bouncing Circles] (https://github.com/okirpane/Ojasvin-s-Repo/blob/master/MultiBallandSquare.pde)
+[Ojasvin's Bouncing Circles](https://github.com/okirpane/Ojasvin-s-Repo/blob/master/MultiBallandSquare.pde)
