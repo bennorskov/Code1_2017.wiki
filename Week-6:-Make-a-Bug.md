@@ -1,0 +1,14 @@
+## Homework!
+Your homework this week is to make a bug!
+
+The requirements are:
+* It has to be a class
+* It has to move around
+* Bonus points for animations
+* Bonus points for other abilities (Eating, pooping, jumping...)
+
+### Link to your repository below by editing this page with your name and link. 
+
+I'd copy and paste this example:
+
+[Ben Norskov's Cute Bug!](https://github.com/bennorskov/Code1_2017/wiki/)
