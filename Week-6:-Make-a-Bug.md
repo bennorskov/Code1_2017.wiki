@@ -14,3 +14,5 @@ I'd copy and paste this example:
 [Ben Norskov's Cute Bug!](https://github.com/bennorskov/Code1_2017/wiki/)
 
 [Ellie's ladybug stampede](https://github.com/elliedlouha/My_Code_1/tree/master/moving_bug)
+
+[Chella Man's Cute Fly!](https://github.com/chellaman/Fly-Class)
