@@ -16,3 +16,5 @@ I'd copy and paste this example:
 [Ellie's ladybug stampede](https://github.com/elliedlouha/My_Code_1/tree/master/moving_bug)
 
 [Chella Man's Cute Fly!](https://github.com/chellaman/Fly-Class)
+
+[Alyssa Joines' Cute Bug!](https://github.com/abjoines/processing/tree/master/bugClass)
