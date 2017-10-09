@@ -23,4 +23,4 @@ I'd copy and paste this example:
 
 [Bateel Saber's bug!](https://github.com/Bateelsaber/Code-1/tree/master/bug)
 
-[Ojasvin Bugs](https://github.com/okirpane/Ojasvin-s-Repo/tree/master/Bug)
+[Ojasvin's Bugs](https://github.com/okirpane/Ojasvin-s-Repo/tree/master/Bug)
