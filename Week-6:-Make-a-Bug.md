@@ -24,3 +24,5 @@ I'd copy and paste this example:
 [Bateel Saber's bug!](https://github.com/Bateelsaber/Code-1/tree/master/bug)
 
 [Ojasvin's Bugs](https://github.com/okirpane/Ojasvin-s-Repo/tree/master/Bug)
+
+[Kimberly Chan's Ant] (https://github.com/chank078/code12017/tree/master/homework/kchan_code1_hw6_bug)
