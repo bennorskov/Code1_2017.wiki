@@ -18,3 +18,5 @@ I'd copy and paste this example:
 [Chella Man's Cute Fly!](https://github.com/chellaman/Fly-Class)
 
 [Alyssa Joines' Cute Bug!](https://github.com/abjoines/processing/tree/master/bugClass)
+
+[Yizhou Chen's Cockroach) !](https://github.com/chenyizhou97/Code1/tree/master/Bugs_projects)
