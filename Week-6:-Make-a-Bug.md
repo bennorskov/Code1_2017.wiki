@@ -25,4 +25,4 @@ I'd copy and paste this example:
 
 [Ojasvin's Bugs](https://github.com/okirpane/Ojasvin-s-Repo/tree/master/Bug)
 
-[Kimberly Chan's Ant] (https://github.com/chank078/code12017/tree/master/homework/kchan_code1_hw6_bug)
+[Kimberly Chan's Ant](https://github.com/chank078/code12017/tree/master/homework/kchan_code1_hw6_bug)
