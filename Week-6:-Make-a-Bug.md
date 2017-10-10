@@ -36,3 +36,5 @@ Julie Kim's [Spider](https://github.com/jkim289/Code-1-2017/blob/master/spiderAn
 Andy Sun's Bug [Sketch](https://github.com/suna151/code1/blob/master/hw6sketch) and [Class](https://github.com/suna151/code1/blob/master/hw6class)
 
 [Qinglin Wang's Butterfly](https://github.com/wangq814/Qinglin/tree/master/butterfly_week6)
+
+Mickell Ford II's [Demonbug config](https://github.com/onyxprime0/Onyx_repos/blob/master/Demonbug%20config) and [Core] (https://github.com/onyxprime0/Onyx_repos/blob/master/Demonbug%20core)
