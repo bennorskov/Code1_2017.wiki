@@ -37,4 +37,4 @@ Andy Sun's Bug [Sketch](https://github.com/suna151/code1/blob/master/hw6sketch) 
 
 [Qinglin Wang's Butterfly](https://github.com/wangq814/Qinglin/tree/master/butterfly_week6)
 
-Mickell Ford II's [Demonbug config](https://github.com/onyxprime0/Onyx_repos/blob/master/Demonbug%20config) and [Core] (https://github.com/onyxprime0/Onyx_repos/blob/master/Demonbug%20core)
+Mickell Ford II's [Demonbug config](https://github.com/onyxprime0/Onyx_repos/blob/master/Demonbug%20config) and [Core](https://github.com/onyxprime0/Onyx_repos/blob/master/Demonbug%20core)
