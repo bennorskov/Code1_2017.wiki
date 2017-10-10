@@ -33,4 +33,4 @@ I'd copy and paste this example:
 
 Julie Kim's [Spider](https://github.com/jkim289/Code-1-2017/blob/master/spiderAnimation.pde) and [Spider Class](https://github.com/jkim289/Code-1-2017/blob/master/spider.pde)
 
-[Andy Sun's Bug] [Sketch] (https://github.com/suna151/code1/blob/master/hw6sketch) and [Class] (https://github.com/suna151/code1/blob/master/hw6class)
+Andy Sun's Bug [Sketch] (https://github.com/suna151/code1/blob/master/hw6sketch) and [Class] (https://github.com/suna151/code1/blob/master/hw6class)
