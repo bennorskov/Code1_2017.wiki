@@ -30,3 +30,5 @@ I'd copy and paste this example:
 [Jackie Xia's Pac Bug](https://github.com/j4ckietx/Code1B/blob/master/6_bug.pde)
 
 [Natasha Tolia's Walkin Bug](https://github.com/tolin478/Code-1/tree/master/bug_sketch)
+
+Julie Kim's [Spider](https://github.com/jkim289/Code-1-2017/blob/master/spiderAnimation.pde) and [Spider Class](https://github.com/jkim289/Code-1-2017/blob/master/spider.pde)
