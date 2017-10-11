@@ -11,4 +11,5 @@ The video should be uploaded to Youtube, Vimeo, or similar site.
 I'd copy and paste these examples (unless you want to get more creative):
 
 [Ben Norskov's Cute Bug!](https://github.com/bennorskov/Code1_2017/wiki/)
+
 [Ben Norskov's Arc Video](https://www.youtube.com/watch?v=BfJNPBdZq-A)
