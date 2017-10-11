@@ -1,0 +1,14 @@
+## Homework!
+Your homework this week is two parts:
+
+1. To control your bug with keyboard commands!
+2. Find an example of an Arc in real life, record it, then trace the arc
+
+The video should be uploaded to Youtube, Vimeo, or similar site.
+
+### Link to your repository and video below by editing this page with your name and links. 
+
+I'd copy and paste these examples (unless you want to get more creative):
+
+[Ben Norskov's Cute Bug!](https://github.com/bennorskov/Code1_2017/wiki/)
+[Ben Norskov's Arc Video](https://www.youtube.com/watch?v=BfJNPBdZq-A)
