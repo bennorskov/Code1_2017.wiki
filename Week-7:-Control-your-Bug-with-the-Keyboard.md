@@ -15,3 +15,5 @@ I'd copy and paste these examples (unless you want to get more creative):
 [Ben Norskov's Arc Video](https://www.youtube.com/watch?v=BfJNPBdZq-A)
 
 [Chella Man's Key Controlled Bug](https://github.com/chellaman/Fly-Class/tree/master/basicBug)
+
+[Ellie's Lady bug strikes again!](https://github.com/elliedlouha/My_Code_1/tree/master/pressed_keys)
