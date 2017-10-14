@@ -29,7 +29,7 @@ I'd copy and paste this example:
 
 [Julie Kim's Many Bouncing Circles](https://github.com/jkim289/Code-1-2017/blob/master/manyBouncingCircles.pde)
 
-[Kimberly Chan's Bouncing Circles](https://github.com/chank078/code12017/blob/master/k.chan_code1_hw5_bouncingballs/k.chan_code1_hw5_bouncingballs.pde)
+[Kimberly Chan's Bouncing Circles](https://github.com/chank078/code12017/blob/master/homework/kchan_code1_hw5_bouncingballs/kchan_code1_hw5_bouncingballs.pde)
 
 [Alyssa Joines' Many Circles](https://github.com/abjoines/processing/blob/master/manyBouncy.pde)
 
