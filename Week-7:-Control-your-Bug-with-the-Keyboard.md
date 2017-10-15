@@ -16,6 +16,8 @@ I'd copy and paste these examples (unless you want to get more creative):
 
 [Chella Man's Key Controlled Bug](https://github.com/chellaman/Fly-Class/tree/master/basicBug)
 
+[Chella's Arc Video](https://drive.google.com/drive/folders/0B6ZSrOOWki9AR3p0bFZNS2xHV3M)
+
 [Ellie's Lady bug strikes again!](https://github.com/elliedlouha/My_Code_1/tree/master/pressed_keys)
 
 [Ojasvin's Controlled Bug](https://github.com/okirpane/Ojasvin-s-Repo/tree/master/ControlledBug)
