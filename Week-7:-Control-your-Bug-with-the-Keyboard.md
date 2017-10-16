@@ -30,4 +30,6 @@ Andy Sun's Bug [Move](https://github.com/suna151/code1/blob/master/hw7move) and 
 
 [Bateel's Key Controlled Bug](https://github.com/Bateelsaber/Code-1/tree/master/bug_control)
 
+[Bateel's Arc Video](https://vimeo.com/238493312)
+
 Julie Kim's [Moveable Spider Class](https://github.com/jkim289/Code-1-2017/blob/master/spider.pde) and [Spider](https://github.com/jkim289/Code-1-2017/blob/master/spiderAnimation.pde)
