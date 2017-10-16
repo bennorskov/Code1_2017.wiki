@@ -29,3 +29,5 @@ I'd copy and paste these examples (unless you want to get more creative):
 Andy Sun's Bug [Move](https://github.com/suna151/code1/blob/master/hw7move) and [Class](https://github.com/suna151/code1/blob/master/hwclass)
 
 [Bateel's Key Controlled Bug](https://github.com/Bateelsaber/Code-1/tree/master/bug_control)
+
+Julie Kim's [Moveable Spider Class](https://github.com/jkim289/Code-1-2017/blob/master/spider.pde) and [Spider](https://github.com/jkim289/Code-1-2017/blob/master/spiderAnimation.pde)
