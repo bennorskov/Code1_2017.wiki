@@ -27,3 +27,5 @@ I'd copy and paste these examples (unless you want to get more creative):
 [Ojasvin's Video Arc](https://www.youtube.com/watch?v=-UN3KcJYqAM)
 
 Andy Sun's Bug [Move](https://github.com/suna151/code1/blob/master/hw7move) and [Class](https://github.com/suna151/code1/blob/master/hwclass)
+
+[Bateel's Key Controlled Bug](https://github.com/Bateelsaber/Code-1/tree/master/bug_control)
