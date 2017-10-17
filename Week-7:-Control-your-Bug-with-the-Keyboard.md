@@ -41,7 +41,7 @@ Julie Kim's [Moveable Spider Class](https://github.com/jkim289/Code-1-2017/blob/
 [Qinglin Wang's Butterfly](https://github.com/wangq814/Qinglin/tree/master/week7_butterfly)
 
 [Kimberly Chan's Ant](https://github.com/chank078/code12017/blob/master/homework/kchan_code1_hw7_bugmove/kchan_code1_hw7_bugmove.pde)
-[Kimberly Chan's Arc Video](https://vimeo.com/238526143)
+[& Arc Video](https://vimeo.com/238526143)
 
 [Alyssa Joines' Key Bug!](https://github.com/abjoines/processing/blob/master/bugKeys.pde)
 
