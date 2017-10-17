@@ -37,3 +37,5 @@ Julie Kim's [Moveable Spider Class](https://github.com/jkim289/Code-1-2017/blob/
 [Natasha Tolia's Controllable Bug](https://github.com/tolin478/Code-1/tree/master/control_bug)
 
 [Qinglin Wang's Butterfly](https://github.com/wangq814/Qinglin/tree/master/week7_butterfly)
+
+[Kimberly Chan's Ant](https://github.com/chank078/code12017/blob/master/homework/kchan_code1_hw7_bugmove/kchan_code1_hw7_bugmove.pde)
