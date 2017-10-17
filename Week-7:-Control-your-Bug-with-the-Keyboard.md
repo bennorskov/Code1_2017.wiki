@@ -28,6 +28,8 @@ I'd copy and paste these examples (unless you want to get more creative):
 
 Andy Sun's Bug [Move](https://github.com/suna151/code1/blob/master/hw7move) and [Class](https://github.com/suna151/code1/blob/master/hwclass)
 
+[Andy Sun's Arc](https://imgur.com/a/cClAJ)
+
 [Bateel's Key Controlled Bug](https://github.com/Bateelsaber/Code-1/tree/master/bug_control)
 
 [Bateel's Arc Video](https://vimeo.com/238493312)
