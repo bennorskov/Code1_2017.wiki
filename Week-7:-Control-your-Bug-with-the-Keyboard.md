@@ -52,3 +52,6 @@ Julie Kim's [Moveable Spider Class](https://github.com/jkim289/Code-1-2017/blob/
 
 [Mickell Ford's bug boi](https://github.com/onyxprime0/Onyx_repos/blob/master/Demonbug%20core)
 [Arc Vid](https://drive.google.com/file/d/0BzKHfc4VfDzGNGlMSEpCZDdGM1k/view?usp=sharing)
+
+[Jackie Xia's Pac Bug](https://github.com/j4ckietx/Code1B/blob/master/6_bug.pde)
+
