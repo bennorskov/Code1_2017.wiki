@@ -29,3 +29,5 @@ Julie Kim's [Midterm](https://github.com/jkim289/Code-1-2017/blob/master/midterm
 [Ellie D's Midterm Space and Time Visual](https://github.com/elliedlouha/My_Code_1/blob/master/swirl/swirl.pde)
 
 [Yizhou Chen's Midterm](https://github.com/chenyizhou97/Code1/tree/master/Midtern_Sketch)
+
+[Alyssa Joines' Midterm 1](https://github.com/abjoines/processing/blob/master/midterm1.pde)[Midterm 2](https://github.com/abjoines/processing/blob/master/midterm2.pde)[Midterm 3](https://github.com/abjoines/processing/blob/master/midterm3.pde)
