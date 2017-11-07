@@ -11,3 +11,5 @@ Please include the image that you created. You can just add it to the repo like 
 Julie Kim's [Midterm](https://github.com/jkim289/Code-1-2017/blob/master/midtermProject_Waves.pde) and [this too](https://github.com/jkim289/Code-1-2017/blob/master/Waves.pde)
 
 [Qinglin Wang's Midterm](https://github.com/wangq814/Qinglin/tree/master/triangle_midterm_1)
+
+[Jackie Xia's Midterm](https://github.com/j4ckietx/Code1B/tree/master/8__midterm_infestation)
