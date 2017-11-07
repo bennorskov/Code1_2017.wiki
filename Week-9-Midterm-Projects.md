@@ -27,3 +27,5 @@ Julie Kim's [Midterm](https://github.com/jkim289/Code-1-2017/blob/master/midterm
 [Natasha Tolia's Midterm](https://github.com/tolin478/Code-1/tree/master/code1%20midterm%20sketches)
 
 [Ellie D's Midterm Space and Time Visual](https://github.com/elliedlouha/My_Code_1/blob/master/swirl/swirl.pde)
+
+[Yizhou Chen's Midterm](https://github.com/chenyizhou97/Code1/tree/master/Midtern_Sketch)
