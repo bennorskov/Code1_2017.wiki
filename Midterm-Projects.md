@@ -19,3 +19,5 @@ Julie Kim's [Midterm](https://github.com/jkim289/Code-1-2017/blob/master/midterm
 [Kimberly Chan's Midterm](https://github.com/chank078/code12017/blob/master/Code1_Midterm/Code1_Midterm_Chan.pde)
 
 [Chella Man's Midterm](https://github.com/chellaman/Midterm-Sound)
+
+[Andy Sun's Midterm Part 1](https://github.com/suna151/code1/blob/master/midtermrose)[Part 2](https://github.com/suna151/code1/blob/master/midtermlavender)[Part 3](https://github.com/suna151/code1/blob/master/midtermorchid)[Part 4](https://github.com/suna151/code1/blob/master/midtermdandelion)
