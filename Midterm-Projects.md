@@ -13,3 +13,5 @@ Julie Kim's [Midterm](https://github.com/jkim289/Code-1-2017/blob/master/midterm
 [Qinglin Wang's Midterm](https://github.com/wangq814/Qinglin/tree/master/triangle_midterm_1)
 
 [Jackie Xia's Midterm](https://github.com/j4ckietx/Code1B/tree/master/8__midterm_infestation)
+
+[Mickell Ford II's Midterm](https://github.com/onyxprime0/Onyx_repos/blob/master/EYESMAN)
