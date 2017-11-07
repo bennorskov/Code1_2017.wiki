@@ -25,3 +25,5 @@ Julie Kim's [Midterm](https://github.com/jkim289/Code-1-2017/blob/master/midterm
 [Andy Sun's Midterm Part 1](https://github.com/suna151/code1/blob/master/midtermrose) [Part 2](https://github.com/suna151/code1/blob/master/midtermlavender) [Part 3](https://github.com/suna151/code1/blob/master/midtermorchid) [Part 4](https://github.com/suna151/code1/blob/master/midtermdandelion)
 
 [Natasha Tolia's Midterm](https://github.com/tolin478/Code-1/tree/master/code1%20midterm%20sketches)
+
+[Ellie D's Midterm Space and Time Visual](https://github.com/elliedlouha/My_Code_1/blob/master/swirl/swirl.pde)
