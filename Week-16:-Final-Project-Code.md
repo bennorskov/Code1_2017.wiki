@@ -7,3 +7,5 @@ Your final was to simulate a natural process on a computer. You need to a link t
 [Ben Norskov's Final Example Link](https://github.com/bennorskov/Code1_2017/wiki/)
 
 [Chella Man's Final ](https://github.com/chellaman/Erosion-Final-Code)
+
+[Kimberly Chan's Final ](https://github.com/chank078/code12017/blob/master/Code1_Final/Chan_Final/Chan_Final.pde)
