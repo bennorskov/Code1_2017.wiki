@@ -19,3 +19,5 @@ Your final was to simulate a natural process on a computer. You need to a link t
 [Chen Yizhou's Final](https://github.com/chenyizhou97/Code1/tree/master/Final_Sketch)
 
 [Bateel Saber's Final](https://github.com/Bateelsaber/Code-1/tree/master/sound%20project)
+
+[Ellie Dlouha's Final Fish](https://github.com/elliedlouha/My_Code_1/tree/master/code_final_update)
