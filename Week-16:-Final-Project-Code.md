@@ -11,3 +11,5 @@ Your final was to simulate a natural process on a computer. You need to a link t
 [Kimberly Chan's Final ](https://github.com/chank078/code12017/blob/master/Code1_Final/Chan_Final/Chan_Final.pde)
 
 [Qinglin Wang's Final](https://github.com/wangq814/Qinglin/tree/master/final_bubbles_Qinglin)
+
+[Jackie Xia's Final](https://github.com/j4ckietx/Code1B/blob/master/9_Final.pde)
