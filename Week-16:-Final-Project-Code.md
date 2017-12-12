@@ -14,4 +14,4 @@ Your final was to simulate a natural process on a computer. You need to a link t
 
 [Jackie Xia's Final](https://github.com/j4ckietx/Code1B/blob/master/9_Final.pde)
 
-[Ojasvin's Final](Ojasvin-s-Repo/FInalAmoeba/AmoebaSimFinal/AmoebaSimFinal.pde)
+[Ojasvin's Final](https://github.com/okirpane/Ojasvin-s-Repo/tree/master/FInalAmoeba/AmoebaSimFinal)
