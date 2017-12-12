@@ -9,3 +9,5 @@ Your final was to simulate a natural process on a computer. You need to a link t
 [Chella Man's Final ](https://github.com/chellaman/Erosion-Final-Code)
 
 [Kimberly Chan's Final ](https://github.com/chank078/code12017/blob/master/Code1_Final/Chan_Final/Chan_Final.pde)
+
+[Qinglin Wang's Final](https://github.com/wangq814/Qinglin/tree/master/final_bubbles_Qinglin)
