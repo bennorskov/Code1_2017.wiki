@@ -17,3 +17,5 @@ Your final was to simulate a natural process on a computer. You need to a link t
 [Ojasvin's Final](https://github.com/okirpane/Ojasvin-s-Repo/tree/master/FInalAmoeba/AmoebaSimFinal)
 
 [Chen Yizhou's Final](https://github.com/chenyizhou97/Code1/tree/master/Final_Sketch)
+
+[Ellie Dlouha's Final Fish](https://github.com/elliedlouha/My_Code_1/blob/master/code_final_update/code_final_update.pde)
